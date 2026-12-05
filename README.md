@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Kritika 👋</h1>
+<h1 align="center">Hi, I'm Kritika Kapoor 👋</h1>
 <p align="center">
   Building agentic AI systems that solve real problems in healthcare.<br/>
   B.Tech IT '27 · AI Intern @ Swastya AI · Lucknow, India
