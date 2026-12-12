@@ -11,7 +11,7 @@
 </p>
 
 ## 🔭 What I'm working on
-- 🔍 **PolicyLens** (in progress): cited question answering over health-insurance policies, and my way of learning agentic AI with **LangChain**,**LangFuse** and **LangGraph**
+- 🔍 **PolicyLens** (in progress): cited question answering over health-insurance policies, and my way of learning agentic AI with **LangChain**, **LangFuse** and **LangGraph**
 
 ## 📌 Featured Projects
 | Project | What it does | Stack |
