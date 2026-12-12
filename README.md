@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Kritika Kapoor 👋</h1>
 <p align="center">
   Building agentic AI systems that solve real problems.<br/>
-  B.Tech IT '27 · AI Intern @ Swastya AI · Lucknow, India
+  B.Tech IT '27 · Lucknow, India
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 </p>
 
 ## 🔭 What I'm working on
-- 🔍 **PolicyLens** (in progress): cited question answering over health-insurance policies, and my way of learning agentic AI with **LangChain** and **LangGraph**
+- 🔍 **PolicyLens** (in progress): cited question answering over health-insurance policies, and my way of learning agentic AI with **LangChain**,**LangFuse** and **LangGraph**
 
 ## 📌 Featured Projects
 | Project | What it does | Stack |
